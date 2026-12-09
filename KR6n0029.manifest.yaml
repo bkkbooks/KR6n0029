@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6n0029/v1
 canonical_location: https://kanripo.org/bkk/KR6n0029/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 成唯識論掌中樞要
   identifiers:
-    alt_id:
-    - T43n1831
+    krp: KR6n0029
+    cbeta: T43n1831
+    cbeta_old_id: T43n1831
+    authorityid: CA0000462
+    json_key: T1831
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T43/T43n1831.xml
@@ -15,80 +18,40 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 甲
-  label: 甲
-  source_xml_id: wit1
-- short: 大
-  label: 大
-  source_xml_id: wit.orig
-- short: 原
-  label: 原
-  source_xml_id: wit2
-- short: 乙
-  label: 乙
-  source_xml_id: wit3
-- short: 丙
-  label: 丙
-  source_xml_id: wit4
-- short: 丁
-  label: 丁
-  source_xml_id: wit5
-- short: T
+- {short: 甲, label: 甲, source_xml_id: wit1}
+- {short: 大, label: 大, source_xml_id: wit.orig}
+- {short: 原, label: 原, source_xml_id: wit2}
+- {short: 乙, label: 乙, source_xml_id: wit3}
+- {short: 丙, label: 丙, source_xml_id: wit4}
+- {short: 丁, label: 丁, source_xml_id: wit5}
 assets:
   parts:
   - {seq: 0, filename: KR6n0029_000.yaml, hash: 'sha256:5e47576b1e536719ff819570d53bfd1c5b2d1985bac512486526a938d596e4cb'}
-  - {seq: 2, filename: KR6n0029_002.yaml, hash: 'sha256:9105f51a21082e22c10831416141ee6e48d741b98550c368c06a0b0dc73ffc08'}
-  - {seq: 3, filename: KR6n0029_003.yaml, hash: 'sha256:5e8b7d2f7222439f2afe89fedf4b72f303efb364823010127543b5d68964ebee'}
-  - {seq: 4, filename: KR6n0029_004.yaml, hash: 'sha256:9a9c1af137ea84ade541162071227245b786d508b94f49c1df67945b14574fc1'}
-  - {seq: 5, filename: KR6n0029_005.yaml, hash: 'sha256:0a3d05a9553461a127c237f1daeaeb1c9e23058088ebf15e60c5cd92a3f5890b'}
+  - {seq: 2, filename: KR6n0029_002.yaml, hash: 'sha256:ee972ccd98f455f9ebca04f42d2a84fd430829953ce7b708e032309cb063ca68'}
+  - {seq: 3, filename: KR6n0029_003.yaml, hash: 'sha256:b08b36d70aebfb4ce9b2f6134ed09967a6f743df853cc8bd3ddf79512e3de345'}
+  - {seq: 4, filename: KR6n0029_004.yaml, hash: 'sha256:01d661fe17ed4e6d6e5f390284437f96cec278f63e705dfc24e290319ed864e5'}
+  - {seq: 5, filename: KR6n0029_005.yaml, hash: 'sha256:cc9ba72ce6eb38251de4fe9f2dcf9a4e39c74c937721579b1fd1b3cba1919ef5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6n0029_000.markers.yaml, hash: 'sha256:d900f323f055476f1dd2b8582f081af862f1ec912f0ff75041191b2a9ea219eb'}
-  - {seq: 2, role: markers, filename: assets/KR6n0029_002.markers.yaml, hash: 'sha256:7ba43257e9420e7f7da701c850e22b3efd0ea24232d5f9fdba47314c6158358f'}
-  - {seq: 3, role: markers, filename: assets/KR6n0029_003.markers.yaml, hash: 'sha256:7e0e8cb89d02f72f086d57b8f28ccb1281ac3fc2412b3f21a408bf0c08886d1e'}
-  - {seq: 4, role: markers, filename: assets/KR6n0029_004.markers.yaml, hash: 'sha256:a9c6a0ba6c415583f6d17c47802e5a9f7958416ae1e3ca389866bf4933efb907'}
-  - {seq: 5, role: markers, filename: assets/KR6n0029_005.markers.yaml, hash: 'sha256:2227f1a444c16acbd8ab5d04d1cb104190fd4a8da2416e25f2fa6744c4c34ebb'}
+  - {seq: 0, role: markers, filename: assets/KR6n0029_000.markers.yaml, hash: 'sha256:8c95c99406d81799966e7669e5836bb0e1516b515a63dd8f2928ea9d5650eaf0'}
+  - {seq: 2, role: markers, filename: assets/KR6n0029_002.markers.yaml, hash: 'sha256:468865bff5952be0b0aa207cd5e171250e4506fc4b0e75691b7573ba9cff7067'}
+  - {seq: 3, role: markers, filename: assets/KR6n0029_003.markers.yaml, hash: 'sha256:a3b69c3b510c721182106426ab5deadc26b056adcc96569e865999bd558ee318'}
+  - {seq: 4, role: markers, filename: assets/KR6n0029_004.markers.yaml, hash: 'sha256:4150629d39f821e4becdc13586820060b031f7a69e71d5fc2f281965fea7b40b'}
+  - {seq: 5, role: markers, filename: assets/KR6n0029_005.markers.yaml, hash: 'sha256:8532cf7e667a5faf3783fec5d150251b9e862f0a6a37fc6e4c884b11acadc9fa'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6n0029_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 16610
+- ref: {seq: 2, marker_id: KR6n0029_T_001a-juan-start, span: [body, 0, 16610]}
   label: 成唯識論掌中樞要卷上本
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6n0029_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 18497
+- ref: {seq: 3, marker_id: KR6n0029_T_001b-juan-start, span: [body, 0, 18497]}
   label: 成唯識論掌中樞要卷上末
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6n0029_T_002a-juan-start
-    span:
-    - body
-    - 0
-    - 14592
+- ref: {seq: 4, marker_id: KR6n0029_T_002a-juan-start, span: [body, 0, 14592]}
   label: 成唯識論掌中樞要卷下本上
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6n0029_T_002b-juan-start
-    span:
-    - body
-    - 0
-    - 17064
+- ref: {seq: 5, marker_id: KR6n0029_T_002b-juan-start, span: [body, 0, 17064]}
   label: 成唯識論掌中樞要卷下末
   type: juan
   level: 1
-hash: sha256:cea7e125eeaf044d7fb31eb5cc938c0382fc8f2bd9d25d4c8328ac4e26edd516
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:81e4660df25a2265a346b4e6e6e86ca53f8c2bb207b53564f22d30cdd7bd19a8
